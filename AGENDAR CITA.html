@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estilo.css">
+    
+    <!-- Flatpickr CSS para el calendario -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    
+    <!-- Iconos Modernos - Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <title>Agendar Cita | Larry Grisales Psicología - Bogotá, Colombia</title>
+</head>
+
+<body class="body-landing">
+
+    <!-- BARRA SUPERIOR UNIFICADA -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.jpg.jpg" alt="Larry Grisales Psicología" class="logo-img">
+            <span class="brand-name">Larry Grisales | Psicología</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="PAGINA PRINCIPAL.html">Inicio</a></li>
+            <li><a href="NOSOTROS.html">Nosotros</a></li>
+            <li><a href="AGENDAR CITA.html">Agendar Cita</a></li>
+            <li><a href="DIARIO EMOCIONAL.html">Diario Emocional</a></li>
+            <li><a href="PAGINA LOGIN.html" class="btn-login">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <!-- ENCABEZADO DE SECCIÓN -->
+    <header class="encabezado-principal">
+        <h1>Reserva Tu Espacio Terapéutico</h1>
+        <p class="slogan-hero">Selecciona la fecha y hora de tu preferencia para tu sesión psicológica.</p>
+    </header>
+
+    <!-- CONTENEDOR PRINCIPAL DEL FORMULARIO -->
+    <main class="panel-container" style="max-width: 600px; margin: 40px auto;">
+        <section class="card-panel" style="padding: 40px 30px;">
+            <div style="text-align: center; margin-bottom: 25px;">
+                <div class="icono-moderno-container" style="display: block; margin: 0 auto 15px auto; width: 60px; height: 60px;">
+                    <ion-icon name="calendar-outline" style="font-size: 2rem; color: #3a5a40; margin-top: 10px;"></ion-icon>
+                </div>
+                <h2 style="color: #3a5a40; font-size: 1.5rem;">Formulario de Agendamiento</h2>
+                <p class="subtexto-panel">Completa tus datos y agenda tu cita de manera rápida y segura.</p>
+            </div>
+
+            <form id="form-cita" class="form-recurso" onsubmit="event.preventDefault(); agendarCita();">
+                
+                <div class="form-group" style="text-align: left;">
+                    <label for="nombrePaciente" style="display: flex; align-items: center; gap: 8px;">
+                        <ion-icon name="person-outline" style="color: #3a5a40; font-size: 1.1rem;"></ion-icon>
+                        Nombre completo:
+                    </label>
+                    <input type="text" id="nombrePaciente" placeholder="Ej: María Fernanda Gómez" required>
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="correoPaciente" style="display: flex; align-items: center; gap: 8px;">
+                        <ion-icon name="mail-outline" style="color: #3a5a40; font-size: 1.1rem;"></ion-icon>
+                        Correo electrónico:
+                    </label>
+                    <input type="email" id="correoPaciente" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="telefonoPaciente" style="display: flex; align-items: center; gap: 8px;">
+                        <ion-icon name="call-outline" style="color: #3a5a40; font-size: 1.1rem;"></ion-icon>
+                        Número de celular / WhatsApp:
+                    </label>
+                    <input type="tel" id="telefonoPaciente" placeholder="Ej: 300 123 4567" required>
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="fechaCita" style="display: flex; align-items: center; gap: 8px;">
+                        <ion-icon name="calendar-clear-outline" style="color: #3a5a40; font-size: 1.1rem;"></ion-icon>
+                        Selecciona la fecha de tu cita:
+                    </label>
+                    <input type="text" id="fechaCita" placeholder="Haz clic para abrir el calendario" required style="background-color: #fff; cursor: pointer;">
+                    <small style="color: #666; font-size: 0.8rem; display: block; margin-top: 4px;">* Fines de semana y festivos en Colombia se encuentran bloqueados automáticamente.</small>
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="horaCita" style="display: flex; align-items: center; gap: 8px;">
+                        <ion-icon name="time-outline" style="color: #3a5a40; font-size: 1.1rem;"></ion-icon>
+                        Horario disponible:
+                    </label>
+                    <select id="horaCita" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem;">
+                        <option value="">-- Selecciona una hora --</option>
+                        <option value="08:00 AM">08:00 AM - 09:00 AM</option>
+                        <option value="10:00 AM">10:00 AM - 11:00 AM</option>
+                        <option value="02:00 PM">02:00 PM - 03:00 PM</option>
+                        <option value="04:00 PM">04:00 PM - 05:00 PM</option>
+                        <option value="08:00 PM">08:00 PM - 09:00 PM</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-principal" style="width: 100%; padding: 14px; font-size: 1.05rem; margin-top: 15px;">
+                    ✨ Confirmar y Agendar Cita
+                </button>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA CON LOGOS REALES Y UBICACIÓN -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <h3>Larry Grisales | Psicología</h3>
+            <p style="display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.9rem; color: #a3b18a; margin-bottom: 15px;">
+                <ion-icon name="location-outline"></ion-icon>
+                Bogotá, Colombia
+            </p>
+            <p>Acompañamiento clínico, profesional y científico.</p>
+            
+            <div class="footer-links" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 15px;">
+                <p style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                    <ion-icon name="logo-whatsapp" style="font-size: 1.3rem; color: #25d366;"></ion-icon>
+                    <strong>WhatsApp:</strong> 
+                    <a href="https://wa.me/573223354697?text=Hola%20Larry,%20quiero%20agendar%20una%20consulta" target="_blank">+57 322 335 4697</a>
+                </p>
+                
+                <p style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                    <ion-icon name="mail-outline" style="font-size: 1.3rem; color: #a3b18a;"></ion-icon>
+                    <strong>Correo:</strong> 
+                    <a href="mailto:larry.grisales.psicologia@hotmail.com">larry.grisales.psicologia@hotmail.com</a>
+                </p>
+                
+                <p style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                    <ion-icon name="logo-instagram" style="font-size: 1.3rem; color: #e1306c;"></ion-icon>
+                    <strong>Instagram:</strong> 
+                    <a href="https://www.instagram.com/psicologia.grisales.larry777" target="_blank">@psicologia.grisales.larry777</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/573223354697?text=Hola%20Larry,%20quiero%20agendar%20una%20consulta" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       title="Escríbeme por WhatsApp"
+       style="box-shadow: 0 10px 25px rgba(0,0,0,0.3); transition: transform 0.3s ease-out;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+
+    <!-- Flatpickr JS para el calendario interactivo -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

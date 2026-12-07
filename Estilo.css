@@ -1,0 +1,1914 @@
+body{
+
+    background-color:#F5F9FC;
+
+}
+
+h1{
+
+    color:#4F7CAC;
+
+    text-align:center;
+
+    font-size:40px;
+
+}
+
+h2{
+
+    color:#5F6F7A;
+
+    text-align:center;
+
+    font-size:28px;
+
+}
+
+p{
+
+    text-align:center;
+
+    font-size:20px;
+
+    color:#5F6F7A;
+
+}
+
+button{
+
+    background-color:#6FA8C9;
+
+    color:white;
+
+    font-size:18px;
+
+    padding:14px 35px;
+
+    border:none;
+
+    border-radius:10px;
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background-color:#4F7CAC;
+
+    cursor:pointer;
+
+}
+
+.encabezado{
+
+    text-align:center;
+
+    margin-top:60px;
+
+    margin-bottom:30px;
+
+}
+
+.tarjeta{
+    width:320px;
+    margin:30px auto;
+    padding:25px;
+    border:none;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0px 6px 15px rgba(0,0,0,0.10);
+    background-color:#EAF4FB;
+    transition:0.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+    box-shadow:0px 12px 25px rgba(0,0,0,0.15);
+}
+.tarjeta:nth-child(1){
+    background-color:#E3F2FD;
+}
+
+.tarjeta:nth-child(2){
+    background-color:#FCE4EC;
+}
+
+.tarjeta:nth-child(3){
+    background-color:#E8F5E9;
+}
+
+.tarjeta:nth-child(4){
+    background-color:#F3E5F5;
+}
+.tarjeta h3{
+    font-size:23px;
+    color:#40566B;
+    margin-bottom:15px;
+}
+
+nav{
+
+    background-color:#6FA8C9;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin:20px;
+
+    font-size:18px;
+
+}
+
+.contenedor{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+.logo{
+
+    width:120px;
+
+    display:block;
+
+    margin:30px auto;
+
+}
+
+.login{
+
+    width:420px;
+
+    margin:70px auto;
+
+    padding:40px;
+
+    background:white;
+
+    border-radius:20px;
+
+    box-shadow:0px 10px 25px rgba(0,0,0,0.12);
+
+    text-align:center;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:10px;
+
+    margin-bottom:15px;
+
+    border:1px solid #C9DCE8;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    box-sizing:border-box;
+
+}
+
+#mensaje{
+
+    font-weight:bold;
+
+    margin-top:15px;
+
+    color:#D66B7A;
+
+}
+
+footer{
+
+    background-color:#6FA8C9;
+
+    color:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    margin-top:40px;
+
+}
+
+.panel{
+
+    width:900px;
+
+    margin:40px auto;
+
+    text-align:center;
+
+}
+
+.tarjeta-panel{
+
+    background:linear-gradient(135deg,#FFFFFF,#F0F7FC);
+
+    border-radius:15px;
+
+    padding:25px;
+
+    width:280px;
+
+    margin:20px auto;
+
+    box-shadow:0px 6px 15px rgba(0,0,0,0.12);
+
+    transition:0.3s;
+
+    text-align:center;
+
+    cursor:pointer;
+
+}
+
+.icono{
+
+    font-size:60px;
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+}
+
+.tarjeta-panel:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0px 12px 25px rgba(0,0,0,0.20);
+
+}
+
+.menu-panel{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+.campo-password{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    width:100%;
+
+}
+
+.btn-ojo{
+
+    width:50px;
+
+    height:50px;
+
+    padding:0;
+
+    font-size:20px;
+
+    border-radius:10px;
+
+    flex-shrink:0;
+
+}
+
+.formulario-cita{
+
+    margin-top:30px;
+
+    text-align:left;
+
+}
+
+.formulario-cita label{
+
+    display:block;
+
+    font-weight:bold;
+
+    margin-top:18px;
+
+    margin-bottom:8px;
+
+    color:#4F7CAC;
+
+    font-size:18px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #C9DCE8;
+
+    font-size:16px;
+
+    resize:none;
+
+    box-sizing:border-box;
+
+    font-family:Arial;
+
+}
+
+.btn-principal{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:16px;
+
+    font-size:20px;
+
+    border-radius:12px;
+
+    font-weight:bold;
+
+}
+
+.btn-secundario{
+
+    width:100%;
+
+    margin-top:15px;
+
+    background:#9AA8B2;
+
+    border-radius:12px;
+
+}
+
+.btn-secundario:hover{
+
+    background:#7F8D97;
+
+}
+
+#mensajeFecha{
+
+    color:#D66B7A;
+
+    font-weight:bold;
+
+    font-size:16px;
+
+    margin-top:8px;
+
+    margin-bottom:10px;
+
+    text-align:left;
+
+}
+.imagen-servicio{
+    width:180px;
+    height:130px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+/* =========================================
+   DIARIO EMOCIONAL - PSICOCONECTA
+   ========================================= */
+
+.diario-container{
+    min-height:100vh;
+    padding:40px 20px 60px;
+    background:linear-gradient(135deg,#EEF6FF,#F8F2FF,#FFF5F8);
+    box-sizing:border-box;
+}
+
+
+/* ENCABEZADO */
+
+.diario-header{
+    text-align:center;
+    max-width:750px;
+    margin:0 auto 35px;
+}
+
+.diario-header .logo{
+    width:100px;
+    margin:10px auto 20px;
+}
+
+.diario-header h1{
+    color:#536D9E;
+    font-size:38px;
+    margin:10px 0;
+}
+
+.diario-header p{
+    color:#68758A;
+    font-size:18px;
+    line-height:1.6;
+    margin:0 auto;
+    max-width:650px;
+}
+
+
+/* TARJETA PRINCIPAL */
+
+.diario-card{
+    width:700px;
+    max-width:95%;
+    margin:0 auto;
+    padding:40px;
+    background:rgba(255,255,255,0.96);
+    border-radius:25px;
+    box-shadow:0px 12px 35px rgba(91,103,140,0.15);
+    box-sizing:border-box;
+}
+
+
+/* TITULO DE LA TARJETA */
+
+.diario-card h2{
+    color:#536D9E;
+    font-size:28px;
+    margin-top:0;
+    margin-bottom:10px;
+}
+
+.diario-card > p{
+    color:#737F91;
+    font-size:17px;
+    line-height:1.5;
+    margin-bottom:30px;
+}
+
+
+/* ETIQUETAS */
+
+.diario-card label{
+    display:block;
+    margin-top:25px;
+    margin-bottom:10px;
+    color:#596B86;
+    font-size:17px;
+    font-weight:bold;
+}
+
+
+/* SELECT */
+
+.diario-card select{
+    width:100%;
+    padding:15px;
+    border:2px solid #DDE5F2;
+    border-radius:12px;
+    background:#F8FBFF;
+    color:#536174;
+    font-size:16px;
+    box-sizing:border-box;
+    outline:none;
+    transition:0.3s;
+}
+
+.diario-card select:focus{
+    border-color:#AEBFE0;
+    box-shadow:0 0 0 3px rgba(174,191,224,0.20);
+}
+
+
+/* BARRA DE INTENSIDAD */
+
+.diario-card input[type="range"]{
+    width:100%;
+    margin:15px 0 5px;
+    accent-color:#9B8FD8;
+    cursor:pointer;
+}
+
+#valorIntensidad{
+    color:#7A6EAA;
+    font-size:16px;
+    font-weight:bold;
+    margin:5px 0 20px;
+}
+
+
+/* TEXTAREAS */
+
+.diario-card textarea{
+    width:100%;
+    min-height:120px;
+    padding:16px;
+    border:2px solid #E1E6EF;
+    border-radius:15px;
+    background:#FCFDFF;
+    color:#4F5D70;
+    font-size:16px;
+    line-height:1.5;
+    resize:vertical;
+    box-sizing:border-box;
+    outline:none;
+    transition:0.3s;
+    font-family:Arial;
+}
+
+.diario-card textarea:focus{
+    border-color:#B8AEE2;
+    background:white;
+    box-shadow:0 0 0 3px rgba(184,174,226,0.18);
+}
+
+.diario-card textarea::placeholder{
+    color:#A5ADBA;
+}
+
+
+/* BOTÓN GUARDAR */
+
+.diario-card .btn-principal{
+    width:100%;
+    margin-top:35px;
+    padding:17px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#7FA9D8,#9B8FD8);
+    color:white;
+    font-size:19px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0px 6px 15px rgba(126,143,198,0.25);
+    transition:0.3s;
+}
+
+.diario-card .btn-principal:hover{
+    transform:translateY(-3px);
+    box-shadow:0px 10px 22px rgba(126,143,198,0.35);
+}
+
+
+/* BOTÓN VOLVER */
+
+.diario-card .btn-secundario{
+    width:100%;
+    margin-top:15px;
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    background:#E8ECF2;
+    color:#68758A;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.diario-card .btn-secundario:hover{
+    background:#DCE2EB;
+    transform:translateY(-2px);
+}
+
+
+/* ADAPTACIÓN PARA CELULAR */
+
+@media (max-width:750px){
+
+    .diario-container{
+        padding:25px 12px 40px;
+    }
+
+    .diario-card{
+        padding:25px 20px;
+    }
+
+    .diario-header h1{
+        font-size:30px;
+    }
+
+}
+/* =======================================
+   SELECTOR DE MASCOTAS
+======================================= */
+
+.selector-mascota{
+    margin-top:35px;
+    padding:25px;
+    background:linear-gradient(135deg,#F8FBFF,#FBF7FF);
+    border-radius:20px;
+    border:2px solid #E5EAF3;
+}
+
+.selector-mascota h2{
+    color:#536D9E;
+    font-size:25px;
+    margin-bottom:8px;
+}
+
+.selector-mascota > p{
+    color:#7A8495;
+    font-size:16px;
+    margin-bottom:25px;
+}
+
+/* Contenedor de las mascotas */
+
+.mascotas-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+/* Cada mascota */
+
+.mascota-opcion{
+    background:white;
+    border:2px solid #E3E8F1;
+    border-radius:18px;
+    padding:15px 10px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0px 4px 10px rgba(80,100,130,0.08);
+}
+
+/* Imagen */
+
+.mascota-opcion img{
+    width:90px;
+    height:90px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto 10px;
+    transition:0.3s;
+}
+
+/* Nombre */
+
+.mascota-opcion span{
+    display:block;
+    color:#536174;
+    font-size:16px;
+    font-weight:bold;
+}
+
+/* Cuando pasamos el mouse */
+
+.mascota-opcion:hover{
+    transform:translateY(-6px);
+    border-color:#B8AEE2;
+    box-shadow:0px 8px 18px rgba(100,100,150,0.15);
+}
+
+.mascota-opcion:hover img{
+    transform:scale(1.08);
+}
+
+/* Mascota seleccionada */
+
+.mascota-opcion.seleccionada{
+    border-color:#8F82D4;
+    background:linear-gradient(135deg,#F1EEFF,#F8F5FF);
+    box-shadow:0px 0px 0px 4px rgba(143,130,212,0.15),
+               0px 8px 20px rgba(100,90,160,0.18);
+    transform:translateY(-5px);
+}
+
+.mascota-opcion.seleccionada img{
+    transform:scale(1.12);
+}
+
+.mascota-opcion.seleccionada span{
+    color:#7568B5;
+}
+
+/* Adaptación para pantallas pequeñas */
+
+@media(max-width:750px){
+
+    .mascotas-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:450px){
+
+    .mascotas-grid{
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+    }
+
+    .mascota-opcion img{
+        width:70px;
+        height:70px;
+    }
+
+}
+/* Contenedor flotante de la mascota */
+.mascota-flotante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    z-index: 1000;
+    animation: flotar 3s ease-in-out infinite;
+    cursor: pointer;
+}
+
+/* Imagen de la mascota */
+.mascota-flotante img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    filter: drop-shadow(0px 8px 12px rgba(0,0,0,0.15));
+    transition: transform 0.3s ease;
+}
+
+.mascota-flotante img:hover {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Burbuja de diálogo estilo Word */
+.burbuja-dialogo {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    border: 2px solid #DDE5F2;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+    max-width: 220px;
+    position: relative;
+}
+
+.burbuja-dialogo p {
+    margin: 0;
+    font-size: 14px;
+    color: #536174;
+    text-align: left;
+}
+
+/* Animación sutil de flotación */
+@keyframes flotar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+    100% { transform: translateY(0px); }
+}
+/* =======================================
+   ANIMACIONES VIVACES TIPO ASISTENTE ANTIGUO
+   ====================================== */
+
+/* 1. Capibara: Respiración profunda y balanceo zen relajado */
+@keyframes animCapibara {
+    0%, 100% { transform: translateY(0) scale(1, 1) rotate(0deg); }
+    30% { transform: translateY(-8px) scale(1.02, 0.98) rotate(-2deg); }
+    70% { transform: translateY(-3px) scale(0.98, 1.02) rotate(2deg); }
+}
+.animacion-balanceo { animation: animCapibara 3s ease-in-out infinite; }
+
+/* 2. Perro: Saltito alegre con rebote elástico */
+@keyframes animPerro {
+    0%, 100% { transform: translateY(0) scale(1, 1); }
+    40% { transform: translateY(-16px) scale(0.95, 1.05); }
+    60% { transform: translateY(0) scale(1.1, 0.9); } /* Efecto chicle al tocar el suelo */
+}
+.animacion-saltito { animation: animPerro 0.7s ease-in-out infinite; }
+
+/* 3. Pingüino: Bamboleo de lado a lado como caminando */
+@keyframes animPinguino {
+    0%, 100% { transform: translateX(0) rotate(0deg); }
+    25% { transform: translateX(-8px) rotate(-6deg); }
+    75% { transform: translateX(8px) rotate(6deg); }
+}
+.animacion-aleteo { animation: animPinguino 1s ease-in-out infinite; }
+
+/* 4. Pato: Deslizamiento de patinaje fluido con inclinación */
+@keyframes animPato {
+    0%, 100% { transform: translateX(-12px) rotate(-4deg) translateY(0); }
+    50% { transform: translateX(12px) rotate(4deg) translateY(-6px); }
+}
+.animacion-patinaje { animation: animPato 1.2s ease-in-out infinite; }
+
+/* 5. Gato: Ronroneo estirándose suavemente */
+@keyframes animGato {
+    0%, 100% { transform: scale(1, 1) translateY(0); }
+    50% { transform: scale(1.05, 0.97) translateY(-5px); }
+}
+.animacion-ronroneo { animation: animGato 1.6s ease-in-out infinite; }
+
+/* 6. Zorro: Inclinación curiosa de cabeza */
+@keyframes animZorro {
+    0%, 100% { transform: rotate(0deg) translateY(0); }
+    33% { transform: rotate(8deg) translateY(-4px); }
+    66% { transform: rotate(-8deg) translateY(-4px); }
+}
+.animacion-orejas { animation: animZorro 1.4s ease-in-out infinite; }
+
+/* 7. Cerebro, Oso, Conejo, Momia, Drácula: Latido vivo y curioso */
+@keyframes animGeneral {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-12px) scale(1.04, 1.02); }
+}
+.animacion-curioso, .animacion-abrazo, .animacion-brinco, .animacion-momia, .animacion-capa {
+    animation: animGeneral 1.5s ease-in-out infinite;
+}
+#imagenMascotaActual {
+    transition: transform 0.3s ease;
+    cursor: pointer; /* Indica que se puede interactuar */
+}
+/* =======================================
+   ESTILOS PRO PARA EL FORMULARIO DE CITAS
+   ====================================== */
+
+.formulario-cita {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.formulario-cita label {
+    font-weight: 600;
+    color: #374151;
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 16px;
+    font-size: 0.95rem;
+}
+
+.formulario-cita input,
+.formulario-cita select,
+.formulario-cita textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: #1f2937;
+    background-color: #f9fafb;
+    transition: all 0.3s ease;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.formulario-cita input:focus,
+.formulario-cita select:focus,
+.formulario-cita textarea:focus {
+    border-color: #7c3aed; /* Color morado principal de tu app */
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.1);
+}
+
+/* Botones con estilo moderno */
+.formulario-cita .btn-principal {
+    background: linear-gradient(135deg, #7c3aed, #6d28d9);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.formulario-cita .btn-principal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(124, 58, 237, 0.4);
+}
+
+.formulario-cita .btn-secundario {
+    background: transparent;
+    color: #4b5563;
+    border: 2px solid #e5e7eb;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.2s ease;
+}
+
+.formulario-cita .btn-secundario:hover {
+    background-color: #f3f4f6;
+    color: #1f2937;
+}
+/* =======================================
+   LARRY GRISALES | PSICOLOGÍA
+   ESTILO GLOBAL "PASTEL & CLEAN PRO"
+   ====================================== */
+
+:root {
+    --verde-bosque: #3a5a40;      /* Color principal de tu logo */
+    --verde-hoja: #588157;        /* Tono secundario natural */
+    --verde-pastel: #e8f5e9;      /* Fondo suave de acentos */
+    --lavanda-suave: #f3e8ff;     /* Toques para mascotas/diario */
+    --lavanda-borde: #e9d5ff;     /* Bordes finos lavanda */
+    --fondo-pantalla: #f8fafc;    /* Gris/blanco ultra limpio */
+    --tarjeta-blanca: #ffffff;    /* Blanco puro para tarjetas */
+    --texto-oscuro: #2d3748;      /* Texto principal legible */
+    --texto-mutado: #718096;      /* Subtítulos y placeholders */
+    --borde-input: #e2e8f0;       /* Bordes delicados */
+    --sombra-pro: 0 10px 25px -5px rgba(58, 90, 64, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.03);
+}
+
+/* Base General */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--fondo-pantalla);
+    color: var(--texto-oscuro);
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    margin: 0;
+    padding: 20px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Tarjetas Principales (Login, Registro, Agendar) */
+.login, .diario-card, .diario-container {
+    background: var(--tarjeta-blanca);
+    border: 1px solid var(--borde-input);
+    border-radius: 24px;
+    padding: 40px 35px;
+    box-shadow: var(--sombra-pro);
+    width: 100%;
+    max-width: 480px;
+    margin: 20px auto;
+    transition: transform 0.3s ease;
+}
+
+/* Títulos y Subtítulos */
+h1, h2 {
+    color: var(--verde-bosque);
+    font-weight: 700;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+p {
+    color: var(--texto-mutado);
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* Estilo del Logo */
+.logo {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+    border-radius: 16px;
+}
+
+/* Campos de Texto e Inputs */
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--verde-bosque);
+    margin-bottom: 8px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    color: var(--texto-oscuro) !important;
+    background-color: var(--tarjeta-blanca) !important;
+    border: 1.5px solid var(--borde-input);
+    border-radius: 12px;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--verde-bosque);
+    box-shadow: 0 0 0 4px rgba(58, 90, 64, 0.12);
+}
+
+/* Botones con Gradiente Elegante */
+.btn-principal {
+    width: 100%;
+    background: linear-gradient(135deg, var(--verde-bosque), var(--verde-hoja));
+    color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    padding: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(58, 90, 64, 0.25);
+    transition: all 0.25s ease;
+}
+
+.btn-principal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(58, 90, 64, 0.35);
+}
+
+.btn-secundario {
+    width: 100%;
+    background-color: var(--lavanda-suave);
+    color: #6b21a8;
+    border: 1px solid var(--lavanda-borde);
+    border-radius: 14px;
+    padding: 14px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-secundario:hover {
+    background-color: #e9d5ff;
+}
+
+/* Arreglo de la casilla "Mostrar contraseña" */
+.opcion-mostrar-pass {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0 20px 0;
+    justify-content: flex-start;
+}
+
+.opcion-mostrar-pass input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--verde-bosque);
+    cursor: pointer;
+}
+
+.opcion-mostrar-pass label {
+    font-size: 0.9rem;
+    color: var(--texto-mutado);
+    cursor: pointer;
+    margin: 0;
+}
+CSS
+/* =======================================
+   TARJETAS INTERACTIVAS CON ELEVACIÓN (HOVER)
+   ====================================== */
+
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.tarjeta-servicio {
+    background: var(--tarjeta-blanca);
+    border: 1px solid var(--borde-input);
+    border-radius: 20px;
+    padding: 30px 22px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    /* Transición fluida para el efecto de elevación */
+    transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto al pasar el cursor (Mouse Hover) */
+.tarjeta-servicio:hover {
+    transform: translateY(-10px); /* Eleva la tarjeta */
+    box-shadow: 0 15px 35px rgba(58, 90, 64, 0.15); /* Sombra suave con color de marca */
+    border-color: var(--verde-hoja);
+}
+
+.imagen-servicio {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    transition: transform 0.35s ease;
+}
+
+/* Mini zoom en la imagen al elevar la tarjeta */
+.tarjeta-servicio:hover .imagen-servicio {
+    transform: scale(1.03);
+}
+
+.tarjeta-servicio h3 {
+    color: var(--verde-bosque);
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.tarjeta-servicio p {
+    font-size: 0.92rem;
+    color: var(--texto-mutado);
+    line-height: 1.5;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+/* =======================================
+   CORRECCIÓN DE ESTRUCTURA Y LANDING PAGE
+   ====================================== */
+
+/* Corrige la alineación general para la página principal */
+body.body-landing {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    overflow-x: hidden;
+    background-color: #f8fafc;
+}
+
+/* Barra de navegación */
+.barra-navegacion {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.nav-brand {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #3a5a40;
+}
+
+.nav-links a {
+    color: #2d3748;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+.nav-links .btn-nav {
+    background-color: #e8f5e9;
+    color: #3a5a40;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* Header principal con logo centrado arriba */
+.encabezado-principal {
+    text-align: center;
+    padding: 40px 20px;
+    background: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo-principal-landing {
+    width: 150px !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 16px;
+}
+
+.slogan-hero {
+    font-size: 1.1rem;
+    color: #718096;
+    margin-bottom: 25px;
+}
+
+.btn-hero {
+    max-width: 260px;
+    margin: 0 auto;
+}
+
+/* Sección de Servicios centrada en cuadrícula */
+.seccion-servicios {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.subtitulo-seccion {
+    color: #718096;
+    margin-bottom: 35px;
+}
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    width: 100%;
+}
+
+.tarjeta-servicio {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(58, 90, 64, 0.15);
+    border-color: #588157;
+}
+
+.imagen-servicio {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-servicio h3 {
+    color: #3a5a40;
+    margin: 10px 0;
+    font-size: 1.2rem;
+}
+
+.tarjeta-servicio p {
+    font-size: 0.9rem;
+    color: #718096;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.pie-pagina {
+    text-align: center;
+    padding: 25px;
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 50px;
+}
+/* Adaptación para pantallas pequeñas y vista previa de VS Code */
+@media (max-width: 768px) {
+    .barra-navegacion {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 10px;
+        text-align: center;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        margin-left: 0;
+        font-size: 0.88rem;
+    }
+}
+/* =======================================
+   ESTILOS Y CORRECCIÓN PARA EL DIARIO EMOCIONAL
+   ====================================== */
+
+/* Permite que la tarjeta del diario aproveche un ancho cómodo */
+.diario-container {
+    max-width: 650px !important; /* Amplía un poco el contenedor para que quepan bien */
+    width: 100%;
+    margin: 30px auto;
+}
+
+/* Selector de Mascotas en Cuadrícula Adaptable */
+.selector-mascota {
+    margin: 25px 0;
+    text-align: center;
+}
+
+.mascotas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); /* Ajuste automático impecable */
+    gap: 15px;
+    margin-top: 15px;
+    justify-content: center;
+}
+
+.mascota-opcion {
+    background: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 12px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.mascota-opcion:hover {
+    transform: translateY(-4px);
+    border-color: #8b5cf6; /* Tono morado suave al pasar el cursor */
+    box-shadow: 0 6px 15px rgba(139, 92, 246, 0.15);
+}
+
+/* Mascota seleccionada activos */
+.mascota-opcion.seleccionada {
+    border-color: #8b5cf6;
+    background-color: #f3e8ff;
+}
+
+/* Control estricto del tamaño de la imagen de cada mascota */
+.mascota-opcion img {
+    width: 60px !important;  /* Tamaño controlado para que no se salga */
+    height: 60px !important;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.mascota-opcion span {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+/* Ayudante Flotante (Esquina inferior derecha) */
+.mascota-flotante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.mascota-flotante img {
+    width: 70px;
+    height: auto;
+}
+
+.burbuja-dialogo {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 16px 16px 0px 16px;
+    padding: 12px 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 220px;
+}
+
+.burbuja-dialogo p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #2d3748;
+    text-align: left;
+}
+/* =======================================
+   UNIFICACIÓN DE COLOR - DIARIO EMOCIONAL
+   ====================================== */
+
+/* Títulos principales del Diario en Verde Bosque */
+.diario-header h1,
+.diario-card h2,
+.selector-mascota h2 {
+    color: #3a5a40 !important; /* Verde Bosque oficial */
+    font-weight: 700;
+}
+
+/* Subtítulos y textos informativos del Diario */
+.diario-header p,
+.diario-card p,
+.selector-mascota p {
+    color: #718096 !important; /* Gris oscuro elegante */
+}
+
+/* Etiquetas de los campos (Estado emocional, Intensidad, etc.) */
+.diario-card label {
+    color: #3a5a40 !important;
+    font-weight: 600;
+}
+
+/* Iconos y acentos en el selector de mascotas */
+.mascota-opcion.seleccionada {
+    border-color: #3a5a40 !important;
+    background-color: #e8f5e9 !important; /* Verde pastel de selección */
+}
+
+/* Color del texto en la burbuja de la mascota flotante */
+.burbuja-dialogo p {
+    color: #2d3748 !important;
+}
+/* Botón Flotante de WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+/* ==========================================
+   FIX NAVEGACIÓN Y ENCABEZADO
+   ========================================== */
+
+/* 1. Reset básico y contenedor principal */
+body.body-landing {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Barra de Navegación Horizontal */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3a5a40; /* Verde Bosque */
+    padding: 12px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.brand-name {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* 3. Lista de Enlaces en Línea (Sin Puntos) */
+.nav-links {
+    list-style: none; /* Quita los puntos negros */
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    display: inline-block;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #a3b18a; /* Verde suave al pasar el mouse */
+}
+
+.btn-login {
+    background-color: #588157;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: #ffffff !important;
+}
+
+/* 4. Encabezado / Hero Centrado */
+.encabezado-principal {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f4f6f0;
+}
+
+.logo-principal-landing {
+    max-width: 280px; /* Controla el tamaño del logo centrado */
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.encabezado-principal h1 {
+    color: #3a5a40;
+    margin-bottom: 5px;
+}
+
+.slogan-hero {
+    color: #555;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+/* ==========================================
+   ESTILO PROFESIONAL PARA EL FOOTER
+   ========================================== */
+.site-footer {
+    background-color: #3a5a40; /* Verde Bosque igual a la barra superior */
+    color: #ffffff;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-content h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+}
+
+.footer-content p {
+    color: #dad7cd; /* Texto suave legible */
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-links p {
+    margin: 5px 0;
+    color: #ffffff;
+}
+
+.footer-links a {
+    color: #a3b18a; /* Verde pastel claro para enlaces */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+/* ==========================================
+   ESTILOS PARA PANEL PRIVADO (PANEL.HTML)
+   ========================================== */
+.panel-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.card-panel {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #3a5a40;
+}
+
+.card-panel h2 {
+    color: #3a5a40;
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+.subtexto-panel {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.form-recurso {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.file-input {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.btn-upload {
+    align-self: flex-start;
+    padding: 12px 24px;
+    margin-top: 10px;
+}
+
+.grid-recursos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.recurso-item-demo {
+    background: #f4f6f0;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #d8e2dc;
+    position: relative;
+}
+
+.badge-recurso {
+    background: #3a5a40;
+    color: #fff;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+.recurso-item-demo h3 {
+    font-size: 1.05rem;
+    color: #2b2d42;
+    margin: 10px 0 5px 0;
+}
+
+.recurso-item-demo p {
+    font-size: 0.85rem;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.btn-secundario-eliminar {
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+/* Botones de Ver Expediente en Verde Bosque */
+.btn-tabla-ver {
+    background-color: #3a5a40 !important;
+    color: #ffffff !important;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-tabla-ver:hover {
+    background-color: #588157 !important;
+}
+/* =========================================
+   ESTILOS PARA ICONOS MODERNOS (NUEVO)
+   ========================================= */
+
+/* Contenedor para iconos que sobresalen moderno */
+.icono-moderno-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px; /* Tamaño del círculo */
+    height: 45px;
+    background-color: #f4f6f0; /* Fondo muy claro */
+    border-radius: 50%;
+    border: 2px solid #3a5a40; /* Verde Bosque */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Sombra suave */
+    transition: transform 0.3s ease; /* Efecto hover */
+    margin-right: 15px; /* Espacio para el texto */
+    vertical-align: middle; /* Alineación con texto */
+}
+
+.icono-moderno-container:hover {
+    transform: scale(1.1); /* Lanza hacia afuera */
+}
+
+/* El icono SVG dentro del contenedor */
+.icono-moderno-svg {
+    width: 24px; /* Tamaño del icono interno */
+    height: 24px;
+    fill: #3a5a40; /* Color Verde Bosque */
+}
+
+/* Títulos con iconos modernos */
+.card-panel h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espacio entre icono y texto */
+    font-size: 1.5rem;
+}
+
+/* Ajuste para el Diario Emocional */
+.opcion-emocion {
+    font-size: 2.5rem; /* Emoji de texto original, lo dejaremos igual o actualizaremos luego */
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.opcion-emocion:hover {
+    transform: scale(1.2);
+}
+/* =========================================
+   ESTILOS PARA LA MASCOTA FLOTANTE Y WHATSAPP
+   ========================================= */
+
+/* Posición fija de la mascota a la izquierda para que no choque con WhatsApp */
+.mascota-flotante {
+    position: fixed;
+    bottom: 25px;
+    left: 25px; /* Al lado izquierdo de la pantalla */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 9999;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 10px 15px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid #d8e2dc;
+    max-width: 320px;
+    animation: flotarMascota 3s ease-in-out infinite;
+}
+
+.mascota-flotante img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.mascota-flotante img:hover {
+    transform: scale(1.1);
+}
+
+.burbuja-dialogo {
+    font-size: 0.85rem;
+    color: #333;
+    line-height: 1.3;
+}
+
+/* Asegurar que el botón de WhatsApp esté bien anclado a la derecha abajo */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px; /* A la derecha de la pantalla, separado de la mascota */
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    z-index: 9999;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+
+@keyframes flotarMascota {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+/* =========================================
+   DESACTIVAR EL CURSOR DE TEXTO EN TARJETAS Y TÍTULOS
+   ========================================= */
+h1, h2, h3, h4, p, span, .tarjeta-servicio, .card-panel {
+    cursor: default;
+}
+
+/* Mantener el puntero de manito en todo lo que sea interactivo */
+button, a, input[type="checkbox"], select, .mascota-opcion {
+    cursor: pointer;
+}
+/* ===================================================
+   DESACTIVAR SELECCIÓN DE TEXTO Y FORZAR CURSOR FLECHA
+   =================================================== */
+
+/* Desactiva la barrita de texto y fuerza la flecha en toda la web */
+body, h1, h2, h3, h4, h5, h6, p, span, div, label, section, main, header, footer {
+    cursor: default !important;
+    user-select: none !important; /* Evita que el texto se resalte o cambie a barrita */
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+/* Permitir que el usuario pueda escribir normalmente en las cajas de texto */
+input, textarea {
+    cursor: text !important;
+    user-select: text !important;
+    -webkit-user-select: text !important;
+}
+
+/* Mantener el puntero de manito en todo lo cliqueable */
+button, a, select, input[type="checkbox"], .mascota-opcion, ion-icon {
+    cursor: pointer !important;
+}

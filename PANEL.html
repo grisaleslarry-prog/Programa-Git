@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estilo.css">
+    <title>Panel de Control | Larry Grisales Psicología</title>
+</head>
+
+<body class="body-landing">
+
+    <!-- BARRA SUPERIOR -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.jpg.jpg" alt="Larry Grisales Psicología" class="logo-img">
+            <span class="brand-name">Panel Privado | Dr. Larry Grisales</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="PAGINA PRINCIPAL.html">Ver Sitio Web</a></li>
+            <li><a href="DIARIO EMOCIONAL.html">Diario Pacientes</a></li>
+            <li><a href="PERFIL.html">Mi Perfil</a></li>
+            <li><a href="PAGINA PRINCIPAL.html" class="btn-login">Cerrar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <!-- ENCABEZADO DEL PANEL -->
+    <header class="encabezado-principal">
+        <h1>Gestión de Recursos y Historias Clínicas</h1>
+        <p class="slogan-hero">Administración integral de expedientes de pacientes y material clínico.</p>
+    </header>
+
+    <!-- CONTENEDOR DEL PANEL -->
+    <main class="panel-container">
+        
+        <!-- 1. MÓDULO DE HISTORIAS CLÍNICAS (AQUÍ VA) -->
+        <section class="card-panel">
+            <h2>📋 Gestión de Historias Clínicas</h2>
+            <p class="subtexto-panel">Acceso confidencial a expedientes clínicos, sesiones y seguimiento de pacientes.</p>
+
+            <div class="acciones-historias">
+                <input type="text" placeholder="🔍 Buscar paciente por nombre o documento..." class="input-buscar-paciente">
+                <button type="button" class="btn-principal">+ Nueva Historia Clínica</button>
+            </div>
+
+            <div class="tabla-contenedor">
+                <table class="tabla-pacientes">
+                    <thead>
+                        <tr>
+                            <th>Documento</th>
+                            <th>Paciente</th>
+                            <th>Motivo de Consulta</th>
+                            <th>Última Sesión</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1018234567</td>
+                            <td>Juan Pérez</td>
+                            <td>Ansiedad y Regulación Emocional</td>
+                            <td>20/10/2026</td>
+                            <td><span class="badge-activo">En Proceso</span></td>
+                            <td>
+                                <button class="btn-tabla-ver">Ver Expediente</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1020987654</td>
+                            <td>María Gómez</td>
+                            <td>Terapia de Pareja</td>
+                            <td>18/10/2026</td>
+                            <td><span class="badge-activo">En Proceso</span></td>
+                            <td>
+                                <button class="btn-tabla-ver">Ver Expediente</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. MÓDULO PARA ADJUNTAR ARCHIVOS / RECURSOS -->
+        <section class="card-panel">
+            <h2>📤 Adjuntar Nuevo Recurso</h2>
+            <p class="subtexto-panel">Selecciona el tipo de contenido que deseas agregar a tu plataforma.</p>
+            
+            <form id="form-upload-recurso" class="form-recurso">
+                <div class="form-group">
+                    <label for="titulo-recurso">Título del Recurso / Material:</label>
+                    <input type="text" id="titulo-recurso" placeholder="Ej: Guía de Terapia Cognitivo-Conductual para Ansiedad" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tipo-recurso">Tipo de Contenido:</label>
+                    <select id="tipo-recurso">
+                        <option value="imagen">🖼️ Imagen / Infografía</option>
+                        <option value="video">🎥 Video Educativo</option>
+                        <option value="documento">📄 Documento / PDF Clínico</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="archivo-input">Seleccionar Archivo (Imagen o Video):</label>
+                    <input type="file" id="archivo-input" accept="image/*,video/*,.pdf" class="file-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="desc-recurso">Descripción / Indicaciones para el paciente:</label>
+                    <textarea id="desc-recurso" rows="3" placeholder="Ej: Leer este recurso antes de la segunda sesión de control..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-principal btn-upload">
+                    ➕ Guardar y Publicar Recurso
+                </button>
+            </form>
+        </section>
+
+        <!-- 3. GALERÍA DE RECURSOS SUBIDOS -->
+        <section class="card-panel">
+            <h2>📁 Mis Recursos Adjuntados</h2>
+            <p class="subtexto-panel">Aquí podrás visualizar y gestionar todo el contenido subido.</p>
+            
+            <div id="galeria-recursos" class="grid-recursos">
+                <div class="recurso-item-demo">
+                    <span class="badge-recurso">🖼️ Imagen</span>
+                    <h3>Infografía - Regulación Emocional</h3>
+                    <p>Material de lectura rápida enviado a pacientes de terapia individual.</p>
+                    <button class="btn-secundario-eliminar">🗑️ Eliminar</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER DEL PANEL -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <h3>Larry Grisales | Psicología</h3>
+            <p>Sistema de Administración de Recursos Clínicos - Acceso Privado.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

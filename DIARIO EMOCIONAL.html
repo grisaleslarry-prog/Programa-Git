@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estilo.css">
+    
+    <!-- Chart.js para la gráfica de emociones -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Iconos Modernos - Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <title>Larry Grisales | Diario Emocional - Bogotá, Colombia</title>
+</head>
+
+<body class="body-landing">
+
+    <!-- BARRA SUPERIOR UNIFICADA -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.jpg.jpg" alt="Logo Larry Grisales Psicología" class="logo-img">
+            <span class="brand-name">Larry Grisales | Psicología</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="PAGINA PRINCIPAL.html">Inicio</a></li>
+            <li><a href="NOSOTROS.html">Nosotros</a></li>
+            <li><a href="AGENDAR CITA.html">Agendar Cita</a></li>
+            <li><a href="DIARIO EMOCIONAL.html">Diario Emocional</a></li>
+            <li><a href="PAGINA LOGIN.html" class="btn-login">Iniciar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <div class="diario-container" style="max-width: 800px; margin: 40px auto; padding: 0 20px;">
+
+        <!-- ENCABEZADO -->
+        <div class="diario-header" style="text-align: center; margin-bottom: 30px;">
+            <h1>Mi diario emocional</h1>
+            <p style="color: #555;">
+                Un espacio para escuchar tus emociones, reflexionar y conocerte mejor.
+            </p>
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="diario-card" style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px;">
+
+            <h2>¿Cómo te sientes hoy?</h2>
+            <p style="color: #666; margin-bottom: 20px;">
+                Registra lo que estás viviendo. No hay respuestas correctas o incorrectas.
+            </p>
+
+            <!-- EMOCIÓN -->
+            <label for="emocion" style="display: block; font-weight: 600; margin-bottom: 8px; color: #3a5a40;">
+                🧠 Estado emocional
+            </label>
+            <select id="emocion" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 20px;">
+                <option value="">Selecciona cómo te sientes</option>
+                <option value="Muy bien">😄 Muy bien</option>
+                <option value="Bien">🙂 Bien</option>
+                <option value="Neutral">😐 Neutral</option>
+                <option value="Triste">😔 Triste</option>
+                <option value="Ansioso">😰 Ansioso/a</option>
+                <option value="Enojado">😡 Enojado/a</option>
+                <option value="Muy triste">😢 Muy triste</option>
+            </select>
+ 
+            <!-- COMPAÑERO EMOCIONAL -->
+            <div class="selector-mascota" style="margin-bottom: 25px;">
+                <h2>🐾 Elige tu compañero</h2>
+                <p style="color: #666; margin-bottom: 15px;">
+                    Escoge la mascota que quieres que te acompañe en tu diario.
+                </p>
+
+                <div class="mascotas-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 15px;">
+
+                    <div class="mascota-opcion" data-mascota="gato" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-gato.png" alt="Gato" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🐱 Gato</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="capibara" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-capibara.png" alt="Capibara" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🦫 Capibara</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="cerebro" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-cerebro.png" alt="Cerebro" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🧠 Cerebro</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="perro" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-perro.png" alt="Perro" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🐶 Perro</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="oso" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-oso.png" alt="Oso" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🐻 Oso</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="pinguino" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-pinguino.png" alt="Pingüino" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🐧 Pingüino</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="zorro" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-zorro.png" alt="Zorro" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🦊 Zorro</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="conejo" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-conejo.png" alt="Conejo" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🐰 Conejo</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="momia" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-momia.png" alt="Momia" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🧟 Momia</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="dracula" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-dracula.png" alt="Drácula" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🧛 Drácula</span>
+                    </div>
+
+                    <div class="mascota-opcion" data-mascota="pato" style="cursor: pointer; text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+                        <img src="mascota-pato.png" alt="Pato" style="width: 50px; height: 50px; object-fit: contain;">
+                        <span style="display: block; font-size: 0.85rem; margin-top: 5px;">🦆 Pato</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- INTENSIDAD -->
+            <label for="intensidad" style="display: block; font-weight: 600; margin-bottom: 8px; color: #3a5a40;">
+                📊 ¿Qué tan intensa es esta emoción?
+            </label>
+            <input type="range" id="intensidad" min="1" max="10" value="5" style="width: 100%; accent-color: #3a5a40;">
+            <p id="valorIntensidad" style="margin-bottom: 20px; font-weight: 500;">
+                Intensidad: 5/10
+            </p>
+
+            <!-- SECCIÓN DE ESTADÍSTICAS / GRÁFICA EMOCIONAL -->
+            <div class="diario-card" style="margin-top: 30px; background: #f9fbf7; padding: 20px; border-radius: 8px; border: 1px solid #e2e8df;">
+                <h2>📈 Tu evolución emocional</h2>
+                <p style="color: #666; margin-bottom: 15px;">Observa cómo han variado tus emociones y su intensidad en el tiempo.</p>
+                <div style="position: relative; height:300px; width:100%;">
+                    <canvas id="graficaEmociones"></canvas>
+                </div>
+            </div>
+
+            <!-- SITUACIÓN -->
+            <label for="situacion" style="display: block; font-weight: 600; margin-top: 20px; margin-bottom: 8px; color: #3a5a40;">
+                📌 ¿Qué ocurrió hoy?
+            </label>
+            <textarea id="situacion" rows="5" placeholder="Describe brevemente la situación que ocurrió..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 15px;"></textarea>
+
+            <!-- PENSAMIENTO -->
+            <label for="pensamiento" style="display: block; font-weight: 600; margin-bottom: 8px; color: #3a5a40;">
+                💭 ¿Qué pensamientos tuviste?
+            </label>
+            <textarea id="pensamiento" rows="5" placeholder="¿Qué pasó por tu mente en ese momento?" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 15px;"></textarea>
+
+            <!-- CONDUCTA -->
+            <label for="conducta" style="display: block; font-weight: 600; margin-bottom: 8px; color: #3a5a40;">
+                🧍 ¿Cómo reaccionaste?
+            </label>
+            <textarea id="conducta" rows="5" placeholder="Describe qué hiciste o cómo respondiste..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 15px;"></textarea>
+
+            <!-- ESTRATEGIA -->
+            <label for="estrategia" style="display: block; font-weight: 600; margin-bottom: 8px; color: #3a5a40;">
+                🛠️ ¿Qué hiciste para sentirte mejor?
+            </label>
+            <textarea id="estrategia" rows="5" placeholder="Ejemplo: hablé con alguien, respiré, salí a caminar..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 15px;"></textarea>
+
+            <!-- NECESIDAD -->
+            <label for="necesidad" style="display: block; font-weight: 600; margin-bottom: 8px; color: #3a5a40;">
+                ❤️ ¿Qué necesitas en este momento?
+            </label>
+            <textarea id="necesidad" rows="4" placeholder="Escribe qué crees que necesitas ahora..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; margin-bottom: 25px;"></textarea>
+
+            <!-- BOTONES -->
+            <button type="button" class="btn-principal" onclick="guardarDiario()" style="width: 100%; padding: 12px; margin-bottom: 12px;">
+                💾 Guardar entrada
+            </button>
+
+            <button type="button" class="btn-secundario" onclick="window.location.href='PANEL.html'" style="width: 100%; padding: 12px; background: #e2e8df; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; color: #3a5a40;">
+                ← Volver al panel
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- AYUDANTE VIRTUAL TIPO MASCOTA -->
+    <div id="mascotaAyudante" class="mascota-flotante">
+        <img id="imagenMascotaActual" src="mascota-gato.png" alt="Mascota Virtual">
+        <div class="burbuja-dialogo">
+            <p id="textoMascota">¡Hola! Estoy aquí para acompañarte hoy. 😊</p>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA CON LOGOS REALES Y UBICACIÓN -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <h3>Larry Grisales | Psicología</h3>
+            <p style="display: flex; align-items: center; justify-content: center; gap: 6px; font-size: 0.9rem; color: #a3b18a; margin-bottom: 15px;">
+                <ion-icon name="location-outline"></ion-icon>
+                Bogotá, Colombia
+            </p>
+            <p>Acompañamiento clínico, profesional y científico.</p>
+            
+            <div class="footer-links" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 15px;">
+                <p style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                    <ion-icon name="logo-whatsapp" style="font-size: 1.3rem; color: #25d366;"></ion-icon>
+                    <strong>WhatsApp:</strong> 
+                    <a href="https://wa.me/573223354697?text=Hola%20Larry,%20quiero%20agendar%20una%20consulta" target="_blank">+57 322 335 4697</a>
+                </p>
+                
+                <p style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                    <ion-icon name="mail-outline" style="font-size: 1.3rem; color: #a3b18a;"></ion-icon>
+                    <strong>Correo:</strong> 
+                    <a href="mailto:larry.grisales.psicologia@hotmail.com">larry.grisales.psicologia@hotmail.com</a>
+                </p>
+                
+                <p style="display: flex; align-items: center; gap: 8px; margin: 0;">
+                    <ion-icon name="logo-instagram" style="font-size: 1.3rem; color: #e1306c;"></ion-icon>
+                    <strong>Instagram:</strong> 
+                    <a href="https://www.instagram.com/psicologia.grisales.larry777" target="_blank">@psicologia.grisales.larry777</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/573223354697?text=Hola%20Larry,%20quiero%20agendar%20una%20consulta" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       title="Escríbeme por WhatsApp"
+       style="box-shadow: 0 10px 25px rgba(0,0,0,0.3); transition: transform 0.3s ease-out;">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Estilo.css">
+    <title>Mi Perfil | Larry Grisales Psicología</title>
+</head>
+
+<body class="body-landing">
+
+    <!-- BARRA SUPERIOR UNIFICADA -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <img src="logo.jpg.jpg" alt="Larry Grisales Psicología" class="logo-img">
+            <span class="brand-name">Larry Grisales | Psicología</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="PAGINA PRINCIPAL.html">Inicio</a></li>
+            <li><a href="DIARIO EMOCIONAL.html">Diario Emocional</a></li>
+            <li><a href="PANEL.html">Panel de Control</a></li>
+            <li><a href="PERFIL.html">Mi Perfil</a></li>
+            <li><a href="PAGINA PRINCIPAL.html" class="btn-login">Cerrar Sesión</a></li>
+        </ul>
+    </nav>
+
+    <!-- ENCABEZADO DE SECCIÓN -->
+    <header class="encabezado-principal">
+        <h1>Mi Perfil de Usuario</h1>
+        <p class="slogan-hero">Consulta y actualiza tu información personal y de contacto.</p>
+    </header>
+
+    <!-- CONTENEDOR DEL PERFIL -->
+    <main class="panel-container" style="max-width: 500px; margin: 40px auto;">
+        <section class="card-panel" style="padding: 35px 25px;">
+            <div style="text-align: center; margin-bottom: 20px;">
+                <img src="logo.jpg.jpg" alt="Logo Psicoconecta" style="width: 85px; height: 85px; border-radius: 50%; border: 2px solid #3a5a40; margin-bottom: 10px;">
+                <h2 style="color: #3a5a40;">Información Personal</h2>
+                <p class="subtexto-panel">Mantén tus datos actualizados para tus citas y seguimiento.</p>
+            </div>
+
+            <form class="form-recurso">
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="nombrePerfil">👤 Nombre completo:</label>
+                    <input 
+                        type="text" 
+                        id="nombrePerfil" 
+                        placeholder="Tu nombre completo">
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="correoPerfil">📧 Correo electrónico:</label>
+                    <input 
+                        type="email" 
+                        id="correoPerfil" 
+                        placeholder="Tu correo electrónico" 
+                        readonly 
+                        style="background-color: #f0f0f0; cursor: not-allowed;">
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="telefonoPerfil">📱 Número de celular:</label>
+                    <input 
+                        type="tel" 
+                        id="telefonoPerfil" 
+                        placeholder="Ej: 300 123 4567">
+                </div>
+
+                <div class="form-group" style="text-align: left;">
+                    <label for="rolPerfil">🏷️ Tipo de usuario:</label>
+                    <input 
+                        type="text" 
+                        id="rolPerfil" 
+                        value="Paciente" 
+                        readonly 
+                        style="background-color: #f0f0f0; cursor: not-allowed;">
+                </div>
+
+                <button 
+                    type="button" 
+                    class="btn-principal" 
+                    style="width: 100%; padding: 12px; margin-top: 15px; font-size: 1rem;">
+                    💾 Guardar Cambios
+                </button>
+
+                <div style="margin-top: 15px;">
+                    <button 
+                        type="button" 
+                        class="btn-secundario-eliminar" 
+                        style="background-color: #588157; width: 100%; padding: 10px;" 
+                        onclick="window.location.href='PANEL.html'">
+                        ← Volver al Panel
+                    </button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA UNIFICADO -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <h3>Larry Grisales | Psicología</h3>
+            <p>Acompañamiento clínico, profesional y científico.</p>
+            
+            <div class="footer-links">
+                <p>📱 <strong>WhatsApp:</strong> 
+                   <a href="https://wa.me/573223354697?text=Hola%20Larry,%20tengo%20una%20consulta" target="_blank">+57 322 335 4697</a>
+                </p>
+                
+                <p>✉️ <strong>Correo:</strong> 
+                   <a href="mailto:larry.grisales.psicologia@hotmail.com">larry.grisales.psicologia@hotmail.com</a>
+                </p>
+                
+                <p>📸 <strong>Instagram:</strong> 
+                   <a href="https://www.instagram.com/psicologia.grisales.larry777" target="_blank">@psicologia.grisales.larry777</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DE FIREBASE/LÓGICA -->
+    <script type="module" src="script.js"></script>
+
+    <script>
+        window.addEventListener("load", function () {
+            if (typeof protegerPagina === "function") {
+                protegerPagina();
+            }
+        });
+    </script>
+
+</body>
+
+</html>
